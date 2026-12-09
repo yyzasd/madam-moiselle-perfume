@@ -6,8 +6,8 @@ RECIPE = (
     "30ml perfumer's alcohol drops—base:6 patchouli,5 white musk,4 vanilla,"
     "2 vetiver,2 tonka,1 opoponax; heart:5 Turkish rose,4 jasmine,"
     "3 ylang-ylang,2 mimosa; top:4 bergamot,3 orange,3 mandarin,"
-    "3 orange blossom. Macerate dark 4wk, shake wk1, filter. "
-    "Patch-test; flammable; ≤15% oils."
+    "3 orange blossom. Macerate in dark 4wk, shake wk1, filter. "
+    "Patch-test;flammable;≤15% oils."
 )
 
 
